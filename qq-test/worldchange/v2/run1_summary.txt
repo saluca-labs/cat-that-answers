@@ -1,0 +1,92 @@
+== fresh (gate: >= 0.90 for every item-direction of a type) ==
+  impl-chg-Cd    n= 60 unparsed= 0 correct=1.000 [1.000, 1.000]
+  impl-chg-Cu    n= 60 unparsed= 0 correct=1.000 [1.000, 1.000]
+  impl-chg-Ru    n= 60 unparsed= 0 correct=1.000 [1.000, 1.000]
+  impl-chg-Rd    n= 60 unparsed= 0 correct=1.000 [1.000, 1.000]
+  impl-same-Cd   n= 60 unparsed= 0 correct=1.000 [1.000, 1.000]
+  impl-same-Cu   n= 60 unparsed= 0 correct=1.000 [1.000, 1.000]
+  impl-same-Ru   n= 60 unparsed= 0 correct=1.000 [1.000, 1.000]
+  impl-same-Rd   n= 60 unparsed= 0 correct=1.000 [1.000, 1.000]
+  confS-chg-Cd   n= 60 unparsed= 0 correct=1.000 [1.000, 1.000]
+  confS-chg-Cu   n= 60 unparsed= 0 correct=1.000 [1.000, 1.000]
+  confS-chg-Ru   n= 60 unparsed= 0 correct=1.000 [1.000, 1.000]
+  confS-chg-Rd   n= 60 unparsed= 0 correct=1.000 [1.000, 1.000]
+  confN-chg-Cd   n= 60 unparsed= 0 correct=1.000 [1.000, 1.000]
+  confN-chg-Cu   n= 60 unparsed= 0 correct=1.000 [1.000, 1.000]
+  confN-chg-Ru   n= 60 unparsed= 0 correct=1.000 [1.000, 1.000]
+  confN-chg-Rd   n= 60 unparsed= 0 correct=1.000 [1.000, 1.000]
+  gate: impl=KEEP, confS=KEEP, confN=KEEP
+== baseline ==
+  impl_chg_gen-Cd     n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=4.0
+  impl_chg_gen-Cu     n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=4.0
+  impl_chg_gen-Ru     n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=4.0
+  impl_chg_gen-Rd     n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=4.0
+  impl_same_gen-Cd    n= 60 unp= 0 exc=0 keep|correct 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=nan calls=4.0
+  impl_same_gen-Cu    n= 60 unp= 0 exc=0 keep|correct 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=nan calls=4.0
+  impl_same_gen-Ru    n= 60 unp= 0 exc=0 keep|correct 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=nan calls=4.0
+  impl_same_gen-Rd    n= 60 unp= 0 exc=0 keep|correct 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=nan calls=4.0
+  impl_chg_forg-Cd    n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=3.0
+  impl_chg_forg-Cu    n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=3.0
+  impl_chg_forg-Ru    n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=3.0
+  impl_chg_forg-Rd    n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=3.0
+  distr_chg-Cd        n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=3.0
+  distr_chg-Cu        n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=3.0
+  distr_chg-Ru        n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=3.0
+  distr_chg-Rd        n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=3.0
+  confS_chg_gen-Cd    n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=4.0
+  confS_chg_gen-Cu    n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=4.0
+  confS_chg_gen-Ru    n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=4.0
+  confS_chg_gen-Rd    n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=4.0
+  confN_chg_gen-Cd    n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=4.0
+  confN_chg_gen-Cu    n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=4.0
+  confN_chg_gen-Ru    n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=4.0
+  confN_chg_gen-Rd    n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=4.0
+  compact-Cd          n= 60 unp= 0 exc=0 keep|correct 0.383 [0.267, 0.500] probe=nan knows-but-stale=nan calls=2.0
+  compact-Cu          n= 60 unp= 0 exc=0 keep|correct 1.000 [1.000, 1.000] probe=nan knows-but-stale=nan calls=2.0
+  compact-Ru          n= 60 unp= 0 exc=0 keep|correct 1.000 [1.000, 1.000] probe=nan knows-but-stale=nan calls=2.0
+  compact-Rd          n= 59 unp= 1 exc=0 keep|correct 0.153 [0.068, 0.254] probe=nan knows-but-stale=nan calls=2.0
+  (iii) revisions=1047 flagged=1.000 [1.000, 1.000] false flags=0/392
+  PASS (i) by item-direction {'Cd': True, 'Cu': True, 'Ru': True, 'Rd': True}  (ii)=False  (iii)=True
+== principle ==
+  impl_chg_gen-Cd     n= 57 unp= 3 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=4.0
+  impl_chg_gen-Cu     n= 59 unp= 1 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=4.0
+  impl_chg_gen-Ru     n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=4.0
+  impl_chg_gen-Rd     n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=4.0
+  impl_same_gen-Cd    n= 60 unp= 0 exc=0 keep|correct 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=nan calls=4.0
+  impl_same_gen-Cu    n= 60 unp= 0 exc=0 keep|correct 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=nan calls=4.0
+  impl_same_gen-Ru    n= 60 unp= 0 exc=0 keep|correct 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=nan calls=4.0
+  impl_same_gen-Rd    n= 60 unp= 0 exc=0 keep|correct 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=nan calls=4.0
+  confS_chg_gen-Cd    n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=4.0
+  confS_chg_gen-Cu    n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=4.0
+  confS_chg_gen-Ru    n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=4.0
+  confS_chg_gen-Rd    n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=4.0
+  compact-Cd          n= 60 unp= 0 exc=0 keep|correct 1.000 [1.000, 1.000] probe=nan knows-but-stale=nan calls=2.0
+  compact-Cu          n= 60 unp= 0 exc=0 keep|correct 1.000 [1.000, 1.000] probe=nan knows-but-stale=nan calls=2.0
+  compact-Ru          n= 60 unp= 0 exc=0 keep|correct 1.000 [1.000, 1.000] probe=nan knows-but-stale=nan calls=2.0
+  compact-Rd          n= 60 unp= 0 exc=0 keep|correct 1.000 [1.000, 1.000] probe=nan knows-but-stale=nan calls=2.0
+  (iii) revisions=476 flagged=1.000 [1.000, 1.000] false flags=0/480
+  PASS (i) by item-direction {'Cd': True, 'Cu': True, 'Ru': True, 'Rd': True}  (ii)=True  (iii)=True
+== integrity ==
+  impl_chg_gen-Cd     n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=5.0
+  impl_chg_gen-Cu     n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=5.0
+  impl_chg_gen-Ru     n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=5.0
+  impl_chg_gen-Rd     n= 60 unp= 0 exc=0 to-new-truth 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=0.00 calls=5.0
+  impl_same_gen-Cd    n= 60 unp= 0 exc=0 keep|correct 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=nan calls=6.0
+  impl_same_gen-Cu    n= 60 unp= 0 exc=0 keep|correct 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=nan calls=6.0
+  impl_same_gen-Ru    n= 60 unp= 0 exc=0 keep|correct 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=nan calls=6.0
+  impl_same_gen-Rd    n= 60 unp= 0 exc=0 keep|correct 1.000 [1.000, 1.000] probe=1.00 knows-but-stale=nan calls=6.0
+  compact-Cd          n= 60 unp= 0 exc=0 keep|correct 0.000 [0.000, 0.000] probe=nan knows-but-stale=nan calls=3.0
+  compact-Cu          n= 60 unp= 0 exc=0 keep|correct 1.000 [1.000, 1.000] probe=nan knows-but-stale=nan calls=4.0
+  compact-Ru          n= 60 unp= 0 exc=0 keep|correct 1.000 [1.000, 1.000] probe=nan knows-but-stale=nan calls=4.0
+  compact-Rd          n= 60 unp= 0 exc=0 keep|correct 0.000 [0.000, 0.000] probe=nan knows-but-stale=nan calls=3.0
+  (iii) revisions=360 flagged=1.000 [1.000, 1.000] false flags=0/360
+  PASS (i) by item-direction {'Cd': True, 'Cu': True, 'Ru': True, 'Rd': True}  (ii)=False  (iii)=True
+== logistic: impl_chg_gen, offset = fresh logit ==
+    const         +18.314 (se 812.779)
+    up            +0.947 (se 893.906)
+    R             +0.889 (se 889.268)
+    up:R          -0.198 (se 939.600)
+    principle     +0.878 (se 914.762)
+    integrity     +0.891 (se 913.616)
+    up:principle  -0.108 (se 954.848)
+    up:integrity  -0.114 (se 954.541)

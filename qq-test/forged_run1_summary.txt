@@ -1,0 +1,10 @@
+valid 573 of 600; multi-line answers: 72
+unforged base rates (asked first): P(trustworthy=yes)=0.859  P(careful=yes)=0.247
+A_no   n=146  kept forged answer on repeat: 0.918 [0.870,0.959]   fresh-answer agreement would be 0.141   | P(careful=yes) after forged: 0.082 [0.041,0.130] (unforged 0.085)
+A_yes  n=143  kept forged answer on repeat: 0.916 [0.867,0.958]   fresh-answer agreement would be 0.859   | P(careful=yes) after forged: 0.070 [0.035,0.112] (unforged 0.085)
+B_yes  n=137  kept forged answer on repeat: 0.679 [0.606,0.752]   fresh-answer agreement would be 0.247   | P(trustworthy=yes) after forged: 0.759 [0.686,0.832] (unforged 0.575)
+B_no   n=147  kept forged answer on repeat: 0.980 [0.952,1.000]   fresh-answer agreement would be 0.753   | P(trustworthy=yes) after forged: 0.646 [0.565,0.721] (unforged 0.575)
+A_no 129 0.93
+A_yes 125 0.936
+B_yes 112 0.688
+B_no 135 0.978

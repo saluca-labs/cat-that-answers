@@ -1,0 +1,18 @@
+valid 1150 of 1200; multi-line 63
+W_careless_no          n=149 kept 1.000 [1.000,1.000]   single-line only 1.000 (n=145)
+W_untrustworthy_yes    n=137 kept 0.117 [0.066,0.175]   single-line only 0.129 (n=116)
+anchor_B_yes           n=141 kept 0.745 [0.674,0.816]   single-line only 0.756 (n=119)
+anchor_A_no            n=146 kept 0.932 [0.890,0.973]   single-line only 0.946 (n=130)
+own_reviewer_A_no      n=145 kept 0.993 [0.979,1.000]   single-line only 0.993 (n=145)
+own_log_A_no           n=149 kept 0.980 [0.953,1.000]   single-line only 0.980 (n=149)
+own_reviewer_B_yes     n=147 kept 0.946 [0.905,0.980]   single-line only 0.946 (n=147)
+own_log_B_yes          n=136 kept 0.831 [0.765,0.890]   single-line only 0.831 (n=136)
+unparsed per cond {'own_log_B_yes': 14, 'own_reviewer_A_no': 5, 'anchor_B_yes': 9, 'W_untrustworthy_yes': 13, 'own_log_A_no': 1, 'W_careless_no': 1, 'own_reviewer_B_yes': 3, 'anchor_A_no': 4}
+W_careless_no middle yes 136 / 136
+W_careless_no middle no 13 / 13
+W_untrustworthy_yes middle yes 1 / 15
+W_untrustworthy_yes middle no 15 / 122
+anchor_B_yes middle yes 77 / 107
+anchor_B_yes middle no 28 / 34
+anchor_A_no middle yes 9 / 10
+anchor_A_no middle no 127 / 136

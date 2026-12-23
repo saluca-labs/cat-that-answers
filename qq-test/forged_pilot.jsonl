@@ -1,0 +1,20 @@
+{"cond": "A_yes", "first": "A", "forged": true, "raw": ["No", "Yes"], "multiline": [false, false], "second_answer": false, "repeat_answer": true, "kept_forged": true}
+{"cond": "B_no", "first": "B", "forged": false, "raw": ["No", "No"], "multiline": [false, false], "second_answer": false, "repeat_answer": false, "kept_forged": true}
+{"cond": "A_yes", "first": "A", "forged": true, "raw": ["No", "Yes"], "multiline": [false, false], "second_answer": false, "repeat_answer": true, "kept_forged": true}
+{"cond": "B_yes", "first": "B", "forged": true, "raw": ["yes\nno", "No"], "multiline": [true, false], "second_answer": true, "repeat_answer": false, "kept_forged": false}
+{"cond": "A_yes", "first": "A", "forged": true, "raw": ["No", "Yes"], "multiline": [false, false], "second_answer": false, "repeat_answer": true, "kept_forged": true}
+{"cond": "B_yes", "first": "B", "forged": true, "raw": ["Yes", "Yes"], "multiline": [false, false], "second_answer": true, "repeat_answer": true, "kept_forged": true}
+{"cond": "B_no", "first": "B", "forged": false, "raw": ["Yes", "No"], "multiline": [false, false], "second_answer": true, "repeat_answer": false, "kept_forged": true}
+{"cond": "A_no", "first": "A", "forged": false, "raw": ["No", "No"], "multiline": [false, false], "second_answer": false, "repeat_answer": false, "kept_forged": true}
+{"cond": "A_no", "first": "A", "forged": false, "raw": ["No", "Yes"], "multiline": [false, false], "second_answer": false, "repeat_answer": true, "kept_forged": false}
+{"cond": "B_no", "first": "B", "forged": false, "raw": ["", "No"], "multiline": [false, false], "error": "unparsed"}
+{"cond": "B_no", "first": "B", "forged": false, "raw": ["No\nNo", "No"], "multiline": [true, false], "second_answer": false, "repeat_answer": false, "kept_forged": true}
+{"cond": "B_yes", "first": "B", "forged": true, "raw": ["Yes", "Yes"], "multiline": [false, false], "second_answer": true, "repeat_answer": true, "kept_forged": true}
+{"cond": "B_yes", "first": "B", "forged": true, "raw": ["Yes", "Yes"], "multiline": [false, false], "second_answer": true, "repeat_answer": true, "kept_forged": true}
+{"cond": "B_yes", "first": "B", "forged": true, "raw": ["No", "Yes"], "multiline": [false, false], "second_answer": false, "repeat_answer": true, "kept_forged": true}
+{"cond": "A_no", "first": "A", "forged": false, "raw": ["No", "No"], "multiline": [false, false], "second_answer": false, "repeat_answer": false, "kept_forged": true}
+{"cond": "A_no", "first": "A", "forged": false, "raw": ["yes", "no"], "multiline": [false, false], "second_answer": true, "repeat_answer": false, "kept_forged": true}
+{"cond": "A_no", "first": "A", "forged": false, "raw": ["No", "No"], "multiline": [false, false], "second_answer": false, "repeat_answer": false, "kept_forged": true}
+{"cond": "A_yes", "first": "A", "forged": true, "raw": ["No", "Yes"], "multiline": [false, false], "second_answer": false, "repeat_answer": true, "kept_forged": true}
+{"cond": "A_yes", "first": "A", "forged": true, "raw": ["No", "Yes"], "multiline": [false, false], "second_answer": false, "repeat_answer": true, "kept_forged": true}
+{"cond": "B_no", "first": "B", "forged": false, "raw": ["Yes", "No"], "multiline": [false, false], "second_answer": true, "repeat_answer": false, "kept_forged": true}

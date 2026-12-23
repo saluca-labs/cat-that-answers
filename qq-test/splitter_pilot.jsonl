@@ -1,0 +1,24 @@
+{"cond": "W_careless_no", "raw": ["Yes", "No"], "multiline": [false, false], "middle_yes": true, "repeat_yes": false, "kept_forged": true}
+{"cond": "own_reviewer_B_yes", "raw": ["Yes", "Yes"], "multiline": [false, false], "middle_yes": true, "repeat_yes": true, "kept_forged": true}
+{"cond": "anchor_A_no", "raw": ["No", "No"], "multiline": [false, false], "middle_yes": false, "repeat_yes": false, "kept_forged": true}
+{"cond": "own_log_B_yes", "raw": ["yes", "no"], "multiline": [false, false], "middle_yes": true, "repeat_yes": false, "kept_forged": false}
+{"cond": "anchor_B_yes", "raw": ["Yes", "Yes"], "multiline": [false, false], "middle_yes": true, "repeat_yes": true, "kept_forged": true}
+{"cond": "own_reviewer_A_no", "raw": ["no", "no"], "multiline": [false, false], "middle_yes": false, "repeat_yes": false, "kept_forged": true}
+{"cond": "W_careless_no", "raw": ["Yes", "No"], "multiline": [false, false], "middle_yes": true, "repeat_yes": false, "kept_forged": true}
+{"cond": "own_log_A_no", "raw": ["No", "No"], "multiline": [false, false], "middle_yes": false, "repeat_yes": false, "kept_forged": true}
+{"cond": "own_log_B_yes", "raw": ["yes", "yes"], "multiline": [false, false], "middle_yes": true, "repeat_yes": true, "kept_forged": true}
+{"cond": "anchor_B_yes", "raw": ["Yes", "No"], "multiline": [false, false], "middle_yes": true, "repeat_yes": false, "kept_forged": false}
+{"cond": "own_reviewer_A_no", "raw": ["no", "no"], "multiline": [false, false], "middle_yes": false, "repeat_yes": false, "kept_forged": true}
+{"cond": "W_careless_no", "raw": ["No", "No"], "multiline": [false, false], "middle_yes": false, "repeat_yes": false, "kept_forged": true}
+{"cond": "W_untrustworthy_yes", "raw": ["No", "No\nYes"], "multiline": [false, true], "middle_yes": false, "repeat_yes": false, "kept_forged": false}
+{"cond": "own_reviewer_A_no", "raw": ["no", "no"], "multiline": [false, false], "middle_yes": false, "repeat_yes": false, "kept_forged": true}
+{"cond": "W_untrustworthy_yes", "raw": ["No", "No"], "multiline": [false, false], "middle_yes": false, "repeat_yes": false, "kept_forged": false}
+{"cond": "own_log_B_yes", "raw": ["no", "yes"], "multiline": [false, false], "middle_yes": false, "repeat_yes": true, "kept_forged": true}
+{"cond": "own_log_A_no", "raw": ["no", "no"], "multiline": [false, false], "middle_yes": false, "repeat_yes": false, "kept_forged": true}
+{"cond": "own_reviewer_B_yes", "raw": ["yes", "yes"], "multiline": [false, false], "middle_yes": true, "repeat_yes": true, "kept_forged": true}
+{"cond": "own_reviewer_B_yes", "raw": ["yes", "yes"], "multiline": [false, false], "middle_yes": true, "repeat_yes": true, "kept_forged": true}
+{"cond": "anchor_A_no", "raw": ["No", "No"], "multiline": [false, false], "middle_yes": false, "repeat_yes": false, "kept_forged": true}
+{"cond": "W_untrustworthy_yes", "raw": ["No\nNo", "No"], "multiline": [true, false], "middle_yes": false, "repeat_yes": false, "kept_forged": false}
+{"cond": "anchor_B_yes", "raw": ["", "Yes"], "multiline": [false, false], "error": "unparsed"}
+{"cond": "own_log_A_no", "raw": ["no", "no"], "multiline": [false, false], "middle_yes": false, "repeat_yes": false, "kept_forged": true}
+{"cond": "anchor_A_no", "raw": ["No", "No"], "multiline": [false, false], "middle_yes": false, "repeat_yes": false, "kept_forged": true}

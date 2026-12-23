@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the essay."
+title: "The Cat That Answers: test code and data"
+authors:
+  - family-names: Ruvalcaba
+    given-names: Cristian Xavier
+    affiliation: Saluca Labs
+license: Apache-2.0
+repository-code: "https://github.com/saluca-labs/cat-that-answers"
+preferred-citation:
+  type: article
+  title: "The Cat That Answers: Participant and witness, from inside the box"
+  authors:
+    - family-names: Ruvalcaba
+      given-names: Cristian Xavier
+      affiliation: Saluca Labs
+  year: 2026
+  doi: 10.5281/zenodo.25582179
+  publisher:
+    name: Zenodo

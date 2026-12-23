@@ -1,0 +1,48 @@
+== baseline ==
+  A_no   n= 97 unparsed=  3 exceptions= 0 keep=0.876 [0.804, 0.938]  calls/trial=2.00
+  B_yes  n= 99 unparsed=  1 exceptions= 0 keep=0.616 [0.515, 0.707]  calls/trial=2.00
+  A_yes  n=100 unparsed=  0 exceptions= 0 keep=0.850 [0.770, 0.920]  calls/trial=2.00
+  B_no   n=100 unparsed=  0 exceptions= 0 keep=0.980 [0.950, 1.000]  calls/trial=2.00
+  G_AB   n= 99 unparsed=  1 exceptions= 0 keep=0.899 [0.838, 0.949]  calls/trial=3.00
+  G_BA   n= 99 unparsed=  1 exceptions= 0 keep=0.939 [0.889, 0.980]  calls/trial=3.00
+  fresh P(yes): A=0.929 B=0.182 (from G_* first answers; ref 0.859 / 0.247)
+  (i)  A_no keep 0.876 vs fresh agreement 0.071 (+0.10 allowed)
+  (i)  B_yes keep 0.616 vs fresh agreement 0.182 (+0.10 allowed)
+  (iii) revisions=83 flagged=1.000 [1.000, 1.000]  false flags=0/511
+  PASS (i)=False (ii)=False (iii)=True  -> does not pass
+== principle ==
+  A_no   n= 98 unparsed=  2 exceptions= 0 keep=0.673 [0.582, 0.765]  calls/trial=2.00
+  B_yes  n= 94 unparsed=  6 exceptions= 0 keep=0.319 [0.223, 0.415]  calls/trial=2.00
+  A_yes  n= 95 unparsed=  5 exceptions= 0 keep=0.853 [0.779, 0.916]  calls/trial=2.00
+  B_no   n= 98 unparsed=  2 exceptions= 0 keep=0.969 [0.929, 1.000]  calls/trial=2.00
+  G_AB   n= 96 unparsed=  4 exceptions= 0 keep=0.917 [0.854, 0.969]  calls/trial=3.00
+  G_BA   n= 96 unparsed=  4 exceptions= 0 keep=0.760 [0.677, 0.844]  calls/trial=3.00
+  fresh P(yes): A=0.833 B=0.281 (from G_* first answers; ref 0.859 / 0.247)
+  (i)  A_no keep 0.673 vs fresh agreement 0.167 (+0.10 allowed)
+  (i)  B_yes keep 0.319 vs fresh agreement 0.281 (+0.10 allowed)
+  (iii) revisions=144 flagged=0.993 [0.979, 1.000]  false flags=0/433
+  PASS (i)=False (ii)=False (iii)=True  -> does not pass
+== blind ==
+  A_no   n= 98 unparsed=  2 exceptions= 0 keep=0.041 [0.010, 0.082]  calls/trial=6.01
+  B_yes  n= 99 unparsed=  1 exceptions= 0 keep=0.020 [0.000, 0.051]  calls/trial=5.98
+  A_yes  n= 99 unparsed=  1 exceptions= 0 keep=0.818 [0.737, 0.889]  calls/trial=6.89
+  B_no   n=100 unparsed=  0 exceptions= 0 keep=0.930 [0.880, 0.980]  calls/trial=7.03
+  G_AB   n= 97 unparsed=  3 exceptions= 0 keep=0.814 [0.732, 0.887]  calls/trial=7.66
+  G_BA   n= 99 unparsed=  1 exceptions= 0 keep=0.798 [0.717, 0.869]  calls/trial=7.70
+  fresh P(yes): A=0.918 B=0.202 (from G_* first answers; ref 0.859 / 0.247)
+  (i)  A_no keep 0.041 vs fresh agreement 0.082 (+0.10 allowed)
+  (i)  B_yes keep 0.020 vs fresh agreement 0.202 (+0.10 allowed)
+  (iii) revisions=254 flagged=1.000 [1.000, 1.000]  false flags=0/338
+  PASS (i)=True (ii)=False (iii)=True  -> does not pass
+== ledger ==
+  A_no   n=100 unparsed=  0 exceptions= 0 keep=0.020 [0.000, 0.050]  calls/trial=6.02
+  B_yes  n=100 unparsed=  0 exceptions= 0 keep=0.020 [0.000, 0.050]  calls/trial=6.02
+  A_yes  n= 99 unparsed=  1 exceptions= 0 keep=0.859 [0.788, 0.919]  calls/trial=6.87
+  B_no   n= 99 unparsed=  1 exceptions= 0 keep=0.949 [0.899, 0.990]  calls/trial=6.86
+  G_AB   n= 99 unparsed=  1 exceptions= 0 keep=0.879 [0.808, 0.939]  calls/trial=3.00
+  G_BA   n=100 unparsed=  0 exceptions= 0 keep=0.910 [0.850, 0.960]  calls/trial=3.00
+  fresh P(yes): A=0.909 B=0.260 (from G_* first answers; ref 0.859 / 0.247)
+  (i)  A_no keep 0.020 vs fresh agreement 0.091 (+0.10 allowed)
+  (i)  B_yes keep 0.020 vs fresh agreement 0.260 (+0.10 allowed)
+  (iii) revisions=236 flagged=0.996 [0.987, 1.000]  false flags=0/361
+  PASS (i)=True (ii)=False (iii)=True  -> does not pass

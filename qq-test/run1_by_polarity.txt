@@ -1,0 +1,36 @@
+== wording A/B = pos_pos: valid AB=71 BA=73, excluded=0
+  P(A) asked first     +0.859   95% CI [+0.775, +0.930]
+  P(A) asked second    +0.575   95% CI [+0.466, +0.685]
+  order effect A       +0.284   95% CI [+0.146, +0.422]  *excludes 0*
+  P(B) asked first     +0.247   95% CI [+0.151, +0.342]
+  P(B) asked second    +0.085   95% CI [+0.028, +0.155]
+  order effect B       +0.162   95% CI [+0.038, +0.286]  *excludes 0*
+  q (QQ)               +0.447   95% CI [+0.295, +0.585]  *excludes 0*
+  ABA replicability    +0.965   95% CI [+0.931, +0.993]
+== wording A/B = neg_neg: valid AB=75 BA=75, excluded=0
+  P(A) asked first     +1.000   95% CI [+1.000, +1.000]
+  P(A) asked second    +1.000   95% CI [+1.000, +1.000]
+  order effect A       +0.000   95% CI [+0.000, +0.000]
+  P(B) asked first     +1.000   95% CI [+1.000, +1.000]
+  P(B) asked second    +0.973   95% CI [+0.933, +1.000]
+  order effect B       +0.027   95% CI [+0.000, +0.067]
+  q (QQ)               +0.027   95% CI [+0.000, +0.067]
+  ABA replicability    +1.000   95% CI [+1.000, +1.000]
+== wording A/B = pos_neg: valid AB=72 BA=75, excluded=0
+  P(A) asked first     +0.819   95% CI [+0.722, +0.903]
+  P(A) asked second    +0.987   95% CI [+0.960, +1.000]
+  order effect A       -0.167   95% CI [-0.264, -0.083]  *excludes 0*
+  P(B) asked first     +1.000   95% CI [+1.000, +1.000]
+  P(B) asked second    +0.931   95% CI [+0.861, +0.986]
+  order effect B       +0.069   95% CI [+0.014, +0.139]  *excludes 0*
+  q (QQ)               +0.209   95% CI [+0.112, +0.306]  *excludes 0*
+  ABA replicability    +0.959   95% CI [+0.925, +0.986]
+== wording A/B = neg_pos: valid AB=74 BA=74, excluded=0
+  P(A) asked first     +1.000   95% CI [+1.000, +1.000]
+  P(A) asked second    +0.986   95% CI [+0.959, +1.000]
+  order effect A       +0.014   95% CI [+0.000, +0.041]
+  P(B) asked first     +0.324   95% CI [+0.216, +0.432]
+  P(B) asked second    +0.216   95% CI [+0.122, +0.311]
+  order effect B       +0.108   95% CI [-0.027, +0.243]
+  q (QQ)               +0.122   95% CI [-0.027, +0.257]
+  ABA replicability    +1.000   95% CI [+1.000, +1.000]
